@@ -7,14 +7,14 @@ Una tarjeta de producto que permite **incrementar/decrementar** la cantidad y **
 
 ## Estructura
 ```
-caliculando-total/
+calc-checkout/
   ├── index.html     # Marca y controles (usa onclick())
   ├── styles.css     # Estilos (mobile-first)
   └── app.js         # Lógica: querySelector, innerHTML, cálculo del total
 ```
 
 ## Cómo usar
-1. Descarga el `.zip` y extrae los archivos.
+1. Baja el proyecto.
 2. Abre `index.html` con tu navegador.
 3. Presiona `+` o `−` para cambiar la cantidad. El **Total a pagar** se actualiza de inmediato.
 
