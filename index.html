@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculando el total — Tarjeta de producto</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="product-title">
+      <div class="card__media" aria-hidden="true">
+        <!-- Imagen decorativa sencilla con gradiente -->
+        <svg viewBox="0 0 400 240" class="card__img" role="img" aria-label="Producto">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#ff5a5f" />
+              <stop offset="1" stop-color="#ffb347" />
+            </linearGradient>
+          </defs>
+          <rect width="400" height="240" fill="url(#g)"/>
+          <circle cx="320" cy="60" r="40" fill="#fff" fill-opacity="0.2"/>
+          <circle cx="90" cy="180" r="55" fill="#fff" fill-opacity="0.1"/>
+        </svg>
+      </div>
+
+      <div class="card__body">
+        <h1 id="product-title" class="card__title">Ramen “Fake Asian Street Food”</h1>
+        <p class="card__desc">Tazón de ramen picante con vegetales, ideal para delivery.</p>
+
+        <div class="price-row">
+          <span>Precio:</span>
+          <strong class="price" id="price"></strong>
+        </div>
+
+        <div class="qty-row" aria-live="polite">
+          <span class="qty-row__label">Cantidad</span>
+          <div class="qty-row__controls" role="group" aria-label="Controles de cantidad">
+            <button id="btn-minus" class="btn btn--square" onclick="decrement()" aria-label="Disminuir cantidad">−</button>
+            <span id="quantity" class="qty" aria-live="polite" aria-atomic="true">1</span>
+            <button id="btn-plus" class="btn btn--square" onclick="increment()" aria-label="Aumentar cantidad">+</button>
+          </div>
+        </div>
+
+        <div class="total-row">
+          <span>Total a pagar</span>
+          <strong id="total" class="total"></strong>
+        </div>
+
+        <button class="btn btn--primary" onclick="addToCart()">Añadir al carrito</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        Demo educativa para practicar <code>querySelector</code>, <code>innerHTML</code> y eventos
+        <code>onclick</code>.
+      </p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
